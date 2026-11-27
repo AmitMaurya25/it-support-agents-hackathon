@@ -1,0 +1,5 @@
+# Optional: Microsoft Foundry / Agent Framework entry point (main.py, port 8088). Not needed for the portals.
+agent-framework
+agent-framework-openai
+agent-framework-foundry-hosting
+python-dotenv

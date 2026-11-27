@@ -1,0 +1,28 @@
+# core
+pydantic>=2.6
+python-dotenv>=1.0
+numpy>=1.26
+requests>=2.31
+# vector store + ingestion
+chromadb>=0.5
+pypdf>=4.0
+python-docx>=1.1
+# observability
+langsmith>=0.1.100
+# LLM providers (install the one you use)
+langchain-core>=0.3
+langchain-openai>=0.2        # OpenAI + Azure OpenAI
+# langchain-anthropic>=0.3   # if LLM_PROVIDER=anthropic
+# orchestration (parts 2-4)
+langgraph>=0.2
+# portals
+streamlit>=1.50          # tested with 1.67 (width= argument)
+pandas>=2.0
+# tests
+pytest>=8.0
+# API + checkpointer (part 2)
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+httpx>=0.27                  # FastAPI TestClient
+langgraph-checkpoint-sqlite>=2.0
